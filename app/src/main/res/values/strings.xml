@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AttendanceApp</string>
+    <string name="logo_grupo_navalos">Logo Grupo Navalos</string>
+    <string name="logo2davalos">Logo Grupo Navalos Blanco</string>
+    <string name="menuhamburger">Logo Hamburger</string>
+    <string name="entrada_trabajador">Entrada de Trabajador</string>
+    <string name="id_empleado_hint">ID de empleado</string>
+    <string name="boton_acceder">Acceder</string>
+    <string name="ayuda_texto">¿Necesitas ayuda?</string>
+    <string name="fecha_marcacion">24 abr. 2024 08:23 am</string>
+    <string name="latitude">-12.0464,-77.0428</string>
+</resources>
