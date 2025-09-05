@@ -10,27 +10,10 @@
     android:padding="24dp"
     android:background="#FFFFFF">
 
-
-
-
-
-    <TextView
-        android:id="@+id/status"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:text="# 32467"
-        android:textColor="#2C3E50"
-        android:textSize="14sp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.47"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/employeeName" />
-
-<!-- Rectángulo guinda -->
+    <!-- Rectángulo guinda -->
     <TextView
         android:id="@+id/headerGuinda"
-        android:layout_width="491dp"
+        android:layout_width="0dp"
         android:layout_height="119dp"
         android:layout_marginTop="12dp"
         android:background="#800000"
@@ -39,12 +22,10 @@
         android:textSize="18sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.734"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <!--logo blanco grupo navalos-->
-
     <ImageView
         android:id="@+id/logoNavalos"
         android:layout_width="236dp"
@@ -54,9 +35,10 @@
         android:src="@drawable/logo2davalos"
         android:translationY="-30dp"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.393"
+        app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@id/headerGuinda" />
+
     <!-- menu hamburger -->
     <ImageView
         android:id="@+id/iconMenu"
@@ -70,10 +52,9 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="@id/headerGuinda" />
 
-
     <androidx.cardview.widget.CardView
         android:id="@+id/cardCeleste"
-        android:layout_width="491dp"
+        android:layout_width="0dp"
         android:layout_height="119dp"
         android:layout_marginTop="12dp"
         app:cardCornerRadius="16dp"
@@ -88,39 +69,14 @@
             android:id="@+id/titleCeleste"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:text="Marcación de Asistencia"
+            android:text="@string/marcacion_asistencia"
             android:textColor="#2C3E50"
             android:textSize="18sp"
             android:textStyle="bold"
             android:gravity="center" />
     </androidx.cardview.widget.CardView>
 
-    <!-- Fecha y hora-->
-    <TextView
-        android:id="@+id/dateyhour"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/fecha_marcacion"
-        android:textColor="#2C3E50"
-        android:textSize="18sp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        tools:layout_editor_absoluteY="306dp" />
-
-
-
-    <!-- latitude-->
-    <TextView
-        android:id="@+id/employeeName2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/latitude"
-        android:textColor="#2C3E50"
-        android:textSize="18sp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        tools:layout_editor_absoluteY="330dp" />
-
+    <!-- Nombre empleado -->
     <TextView
         android:id="@+id/employeeName"
         android:layout_width="wrap_content"
@@ -130,48 +86,85 @@
         android:textSize="18sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        tools:layout_editor_absoluteY="259dp" />
-    <!-- Botón sincronizar-->
-    <Button
-        android:id="@+id/btnSync"
-        android:layout_width="match_parent"
+        app:layout_constraintTop_toBottomOf="@id/cardCeleste" />
+
+    <!-- Status/ID -->
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="4dp"
-        android:backgroundTint="#27AE60"
-        android:text="Sincronizar"
-        android:textColor="#FFFFFF"
+        android:text="# 32467"
+        android:textColor="#2C3E50"
+        android:textSize="14sp"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/btnIngreso" />
-    <!-- Botón salida-->
-    <Button
-        android:id="@+id/btnSalida"
-        android:layout_width="match_parent"
+        app:layout_constraintTop_toBottomOf="@id/employeeName" />
+
+    <!-- Fecha y hora-->
+    <TextView
+        android:id="@+id/dateyhour"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:backgroundTint="#800000"
-        android:text="Salida"
-        android:textColor="#FFFFFF"
+        android:layout_marginTop="16dp"
+        android:text="@string/fecha_marcacion"
+        android:textColor="#2C3E50"
+        android:textSize="18sp"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/btnSync" />
+        app:layout_constraintTop_toBottomOf="@id/status" />
+
+    <!-- latitude-->
+    <TextView
+        android:id="@+id/employeeName2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/latitude"
+        android:textColor="#2C3E50"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dateyhour" />
 
     <!-- Botón ingreso -->
     <Button
         android:id="@+id/btnIngreso"
-        android:layout_width="match_parent"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="48dp"
         android:backgroundTint="#2C3E50"
-        android:text="Ingreso"
+        android:text="@string/ingreso"
         android:textColor="#FFFFFF"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/status" />
-    <!-- Botón Salida -->
+        app:layout_constraintTop_toBottomOf="@id/employeeName2" />
 
+    <!-- Botón sincronizar-->
+    <Button
+        android:id="@+id/btnSync"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#1E8449"
+        android:text="@string/sincronizar"
+        android:textColor="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnIngreso" />
+
+    <!-- Botón salida-->
+    <Button
+        android:id="@+id/btnSalida"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#800000"
+        android:text="@string/salida"
+        android:textColor="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnSync" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
